@@ -50,7 +50,7 @@ The system follows a client-server architecture, with React as the frontend and 
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/NarendraKoya999/soil-farming-agent.git
+   git clone https://github.com/prisha-malandkar/soil-farming-agent.git
    ```
 
 2. Navigate to the project directory:
